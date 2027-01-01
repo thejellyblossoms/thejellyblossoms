@@ -21,6 +21,13 @@
     .home-social-footer { margin-top: 16px; line-height: 1; }
 .music-layout + .music-layout {margin-top:clamp(64px,9vw,112px)}
 .heading {text-wrap:balance}
+.haze-info {container-type:inline-size}
+.haze-info h1 {font-size:min(5.4rem,6vw,12.3cqi);white-space:nowrap}
+@media (max-width:740px) {
+  .haze-info h1 {font-size:min(3.5rem,12.3cqi)}
+}
+.haze-art {overflow:hidden}
+.haze-art img {display:block;width:100.6%;height:auto;margin-left:-0.3%}
 </style>
 </head>
 <body class="content-page">
@@ -38,8 +45,8 @@
 </header>
 <main class="container page-content">
 <div class="music-layout">
-<img alt="In A Yellowy Haze EP cover" class="cover" height="2048" src="assets/in-a-yellowy-haze.webp" width="2048"/>
-<div>
+<div class="cover haze-art"><img alt="In A Yellowy Haze EP cover" height="2048" src="assets/in-a-yellowy-haze.webp" width="2048"/></div>
+<div class="haze-info">
 <h1 class="heading">In A Yellowy Haze</h1>
 <ol class="tracks">
 <li>In A Yellowy Haze</li>
