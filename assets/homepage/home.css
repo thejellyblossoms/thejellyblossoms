@@ -1,0 +1,33 @@
+.profiles {display:flex;align-items:center;justify-content:center;position:absolute;z-index:4}
+.profiles a {display:grid;place-items:center;width:clamp(36px,2.35vw,52px);height:clamp(44px,2.35vw,52px)}
+.profiles svg {width:clamp(19px,1.27vw,30px);height:auto;fill:currentColor}
+.profiles a:focus-visible {outline:2px solid currentColor}
+[data-theme=skytree] .profiles {bottom:32px;left:0;right:0;gap:10px;color:#f5f3ef}
+[data-theme=skytree] .profiles a:hover {color:var(--accent)}
+[data-theme=cabaret] {height:100vh;height:100svh;overflow:hidden;background:black}
+[data-theme=cabaret] .hero-original {width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+[data-theme=cabaret] .site-header {padding-top:0;background:linear-gradient(#0009,transparent);padding-bottom:4vw}
+[data-theme=cabaret] .site-header .brand-logo {width:min(36vw,65svh);height:auto;filter:url(#pink) drop-shadow(0 3px 3px #000) drop-shadow(0 0 13px #ff009a55)}
+[data-theme=cabaret] .nav {margin-top:0;gap:2.1vw}
+[data-theme=cabaret] .nav a {color:#ffe6f7;font:400 max(14px,1vw) Urbanist,Arial,sans-serif;letter-spacing:.16em;text-shadow:0 0 2px #fff,0 0 4px #ff00b7,0 0 8px #ff00ad,0 0 15px #ff009d}
+[data-theme=cabaret] .profiles {top:1.1vw;right:1.55vw;gap:2px;color:#ff65c9}
+[data-theme=cabaret] .profiles svg {filter:drop-shadow(0 0 4px #ff009e80)}
+[data-theme=cabaret] .profiles a:is(:hover,:focus-visible) {color:#ffeafa;filter:drop-shadow(0 0 6px #ff23b8)}
+@media(min-aspect-ratio: 19/10) {
+  [data-theme=cabaret] .hero-original {width:190svh;object-fit:cover;margin:auto;mask-image:linear-gradient(90deg,transparent,black 11%,black 89%,transparent)}
+}
+@media(max-aspect-ratio:5/4) {
+  [data-theme=cabaret] .profiles {right:50%;transform:translateX(50%);top:0}
+  [data-theme=cabaret] .site-header {padding-top:44px}
+  [data-theme=cabaret] .site-header .brand-logo {width:min(86vw,58svh)}
+  [data-theme=cabaret] .nav a {font-size:clamp(10px,2.7vw,16px);letter-spacing:.1em;padding:10px 0}
+  [data-theme=cabaret] .nav {gap:2.2vw}
+  [data-theme=cabaret] .hero-original {object-position:54% bottom}
+}
+@media(min-aspect-ratio: 7/4) {
+  [data-theme=cabaret] .site-header .brand-logo {width:min(36vw,calc(78svh - 76px))}
+  [data-theme=cabaret] .nav a {font-size:clamp(11px,1vw,2svh)}
+}
+@media(min-aspect-ratio:19/10) {
+  [data-theme=cabaret] .site-header .brand-logo {width:min(53svh,calc(69svh - 80px))}
+}
